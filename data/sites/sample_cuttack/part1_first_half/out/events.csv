@@ -1,0 +1,1 @@
+event_id,t_event,track_first,group_first,track_second,group_second,pet_s,severity,rel_speed_kmh,angle_deg,speed_first_kmh,speed_second_kmh,X,Y,img_x,img_y,overlap_flag,clip

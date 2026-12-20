@@ -1,0 +1,109 @@
+{
+  "video": "data/sites/sample_cuttack/part2_second_half/video.mp4",
+  "duration_s": 66.72,
+  "calibration_rmse_m": 0.0012389984078071477,
+  "tracks": 215,
+  "tracks_by_group": {
+    "auto": 16,
+    "car": 50,
+    "heavy": 31,
+    "pedestrian": 38,
+    "two_wheeler": 80
+  },
+  "events": 3,
+  "events_by_severity": {
+    "critical": 2,
+    "serious": 1,
+    "potential": 0
+  },
+  "low_speed_interactions": 5,
+  "rates_per_hour": {
+    "hours": 0.018533333333333332,
+    "all": 161.8705035971223,
+    "critical": 107.9136690647482,
+    "serious": 53.9568345323741,
+    "potential": 0.0
+  },
+  "exposure_movements": {
+    "auto": 5,
+    "car": 20,
+    "heavy": 5,
+    "pedestrian": 2,
+    "two_wheeler": 11
+  },
+  "rates_per_1000_movements": {
+    "pedestrian": {
+      "movements": 2,
+      "critical": 1000.0,
+      "serious": 0.0,
+      "potential": 0.0
+    },
+    "two_wheeler": {
+      "movements": 11,
+      "critical": 0.0,
+      "serious": 90.9090909090909,
+      "potential": 0.0
+    },
+    "all_vulnerable": {
+      "movements": 13,
+      "critical": 153.84615384615384,
+      "serious": 76.92307692307692,
+      "potential": 0.0
+    }
+  },
+  "track_fragments_joined": 80,
+  "speed_summary": [
+    {
+      "group": "all",
+      "n": 12,
+      "p50": 6.365305390679598,
+      "p85": 14.59042639329084,
+      "p95": 19.03148305833147,
+      "share_over_limit": 0.0
+    },
+    {
+      "group": "auto",
+      "n": 1,
+      "p50": 9.11563317704744,
+      "p85": 9.11563317704744,
+      "p95": 9.11563317704744,
+      "share_over_limit": 0.0
+    },
+    {
+      "group": "car",
+      "n": 6,
+      "p50": 3.307523868066925,
+      "p85": 5.865191318716182,
+      "p95": 7.342986055681456,
+      "share_over_limit": 0.0
+    },
+    {
+      "group": "heavy",
+      "n": 2,
+      "p50": 12.246323948274142,
+      "p85": 17.895444201472724,
+      "p95": 19.50947855952946,
+      "share_over_limit": 0.0
+    },
+    {
+      "group": "two_wheeler",
+      "n": 3,
+      "p50": 12.765212656550505,
+      "p85": 16.41564013003118,
+      "p95": 17.458619408168513,
+      "share_over_limit": 0.0
+    }
+  ],
+  "posted_limit_kmh": 30,
+  "severity_bands_s": {
+    "critical": 1.0,
+    "serious": 2.0,
+    "potential": 3.0
+  },
+  "min_relative_speed_kmh": 15.0,
+  "stitching": true,
+  "models": {
+    "vehicle": "models/uvh26_yolov11s.pt",
+    "person": "models/yolo11s.pt"
+  }
+}

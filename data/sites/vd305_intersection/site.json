@@ -1,0 +1,87 @@
+{
+  "name": "vd305_intersection",
+  "road_ref": "VisDrone uav0000305_00000_v (urban intersection, China)",
+  "posted_limit_kmh": 40,
+  "conflict_zone": [
+    [
+      590,
+      190
+    ],
+    [
+      1260,
+      190
+    ],
+    [
+      1260,
+      810
+    ],
+    [
+      590,
+      810
+    ]
+  ],
+  "speed_trap": [
+    [
+      20,
+      470
+    ],
+    [
+      560,
+      470
+    ],
+    [
+      560,
+      640
+    ],
+    [
+      20,
+      640
+    ]
+  ],
+  "calibration_note": "APPROXIMATE: near-nadir drone view treated as a similarity; 21.5 px/m from median car length (~100 px for ~4.6 m). Posted limit 40 km/h assumed.",
+  "source": "VisDrone2019-MOT val, Zhu et al. (TPAMI 2021); frames re-encoded and stabilised to frame 0",
+  "image_points": [
+    [
+      400.0,
+      200.0
+    ],
+    [
+      1500.0,
+      200.0
+    ],
+    [
+      1500.0,
+      900.0
+    ],
+    [
+      400.0,
+      900.0
+    ],
+    [
+      950.0,
+      550.0
+    ]
+  ],
+  "world_points": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      51.16,
+      0.0
+    ],
+    [
+      51.16,
+      -32.56
+    ],
+    [
+      0.0,
+      -32.56
+    ],
+    [
+      25.58,
+      -16.28
+    ]
+  ]
+}

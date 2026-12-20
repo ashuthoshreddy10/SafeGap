@@ -1,0 +1,103 @@
+{
+  "name": "vd137_junction",
+  "road_ref": "VisDrone uav0000137_00458_v (busy urban junction, China)",
+  "posted_limit_kmh": 40,
+  "conflict_zone": [
+    [
+      300,
+      330
+    ],
+    [
+      1300,
+      330
+    ],
+    [
+      1750,
+      600
+    ],
+    [
+      1650,
+      1075
+    ],
+    [
+      80,
+      1075
+    ],
+    [
+      150,
+      640
+    ]
+  ],
+  "speed_trap": [
+    [
+      600,
+      420
+    ],
+    [
+      1300,
+      420
+    ],
+    [
+      1300,
+      700
+    ],
+    [
+      600,
+      700
+    ]
+  ],
+  "calibration_note": "APPROXIMATE: lateral scale 44 px/m at y=550 and 36 px/m at y=370 from zebra stripe period (~1.0 m), giving a level horizon at y=-370; assumed f=1060 px, no roll. Posted limit 40 km/h assumed.",
+  "source": "VisDrone2019-MOT val, Zhu et al. (TPAMI 2021); frames re-encoded and stabilised to frame 0",
+  "image_points": [
+    [
+      960.0,
+      1000.0
+    ],
+    [
+      200.0,
+      1000.0
+    ],
+    [
+      1700.0,
+      1000.0
+    ],
+    [
+      500.0,
+      450.0
+    ],
+    [
+      1400.0,
+      450.0
+    ],
+    [
+      960.0,
+      350.0
+    ]
+  ],
+  "world_points": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      -11.6,
+      0.0
+    ],
+    [
+      11.29,
+      0.0
+    ],
+    [
+      -11.73,
+      14.3
+    ],
+    [
+      11.22,
+      14.3
+    ],
+    [
+      -0.0,
+      19.25
+    ]
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "video": "data/sites/sample_cuttack/part1_first_half/video.mp4",
+  "duration_s": 67.03999999999999,
+  "calibration_rmse_m": 0.0012389984078071477,
+  "tracks": 170,
+  "tracks_by_group": {
+    "auto": 12,
+    "car": 25,
+    "heavy": 19,
+    "pedestrian": 50,
+    "two_wheeler": 64
+  },
+  "events": 0,
+  "events_by_severity": {
+    "critical": 0,
+    "serious": 0,
+    "potential": 0
+  },
+  "low_speed_interactions": 0,
+  "rates_per_hour": {
+    "hours": 0.01862222222222222,
+    "all": 0.0,
+    "critical": 0.0,
+    "serious": 0.0,
+    "potential": 0.0
+  },
+  "exposure_movements": {
+    "auto": 1,
+    "car": 0,
+    "heavy": 1,
+    "pedestrian": 6,
+    "two_wheeler": 7
+  },
+  "rates_per_1000_movements": {
+    "pedestrian": {
+      "movements": 6,
+      "critical": 0.0,
+      "serious": 0.0,
+      "potential": 0.0
+    },
+    "two_wheeler": {
+      "movements": 7,
+      "critical": 0.0,
+      "serious": 0.0,
+      "potential": 0.0
+    },
+    "all_vulnerable": {
+      "movements": 13,
+      "critical": 0.0,
+      "serious": 0.0,
+      "potential": 0.0
+    }
+  },
+  "track_fragments_joined": 41,
+  "speed_summary": [
+    {
+      "group": "all",
+      "n": 11,
+      "p50": 4.809200568719667,
+      "p85": 9.438475809867652,
+      "p95": 12.466144319662046,
+      "share_over_limit": 0.0
+    },
+    {
+      "group": "car",
+      "n": 5,
+      "p50": 3.514471382207683,
+      "p85": 8.767811765285327,
+      "p95": 12.726422961850986,
+      "share_over_limit": 0.0
+    },
+    {
+      "group": "heavy",
+      "n": 3,
+      "p50": 4.466270032312797,
+      "p85": 6.283721878428707,
+      "p95": 6.802993834461825,
+      "share_over_limit": 0.0
+    },
+    {
+      "group": "two_wheeler",
+      "n": 3,
+      "p50": 8.650391540545034,
+      "p85": 9.7537095175967,
+      "p95": 10.068943225325748,
+      "share_over_limit": 0.0
+    }
+  ],
+  "posted_limit_kmh": 30,
+  "severity_bands_s": {
+    "critical": 1.0,
+    "serious": 2.0,
+    "potential": 3.0
+  },
+  "min_relative_speed_kmh": 15.0,
+  "stitching": true,
+  "models": {
+    "vehicle": "models/uvh26_yolov11s.pt",
+    "person": "models/yolo11s.pt"
+  }
+}

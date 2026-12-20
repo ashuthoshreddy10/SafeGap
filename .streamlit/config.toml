@@ -1,0 +1,40 @@
+[server]
+maxUploadSize = 2000
+enableStaticServing = true   # serves static/: fonts/Overpass (SIL OFL), landing/ media and brand/ mark
+
+# Indian highway vernacular: concrete page, asphalt sidebar, NH-sign green actions,
+# milestone yellow kept for the step marker; severity red/orange/amber stay reserved for events.
+[theme]
+base = "light"
+primaryColor = "#0A6B4C"
+backgroundColor = "#EEF0EC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#25282B"
+borderColor = "#CDD2CB"
+linkColor = "#0A6B4C"
+font = "Overpass, sans-serif"
+headingFont = "Overpass, sans-serif"
+headingFontWeights = [800, 750, 700, 700, 700, 700]
+headingFontSizes = ["2.25rem", "1.6rem", "1.3rem", "1.1rem", "1rem", "1rem"]
+baseRadius = "0.4rem"
+showWidgetBorder = true
+chartCategoricalColors = ["#25282B", "#0A6B4C", "#3B82C4", "#8E6CC0", "#7A8279"]
+
+[[theme.fontFaces]]
+family = "Overpass"
+url = "app/static/fonts/Overpass-Variable.ttf"
+weight = "100 900"
+style = "normal"
+
+[theme.sidebar]
+backgroundColor = "#25282B"
+secondaryBackgroundColor = "#33373B"
+textColor = "#EEF0EC"
+primaryColor = "#F4B400"
+borderColor = "#464B50"
+
+[client]
+toolbarMode = "minimal"   # no Deploy button or developer menu in a field tool
+
+[browser]
+gatherUsageStats = false  # offline by design: no telemetry calls

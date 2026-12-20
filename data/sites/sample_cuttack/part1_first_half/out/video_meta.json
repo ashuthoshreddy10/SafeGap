@@ -1,0 +1,10 @@
+{
+  "fps": 24.970167064439142,
+  "frames": 1674,
+  "duration_s": 67.03999999999999,
+  "width": 1080,
+  "height": 606,
+  "sample_step": 2,
+  "vehicle_model": "models/uvh26_yolov11s.pt",
+  "person_model": "models/yolo11s.pt"
+}

@@ -1,0 +1,95 @@
+{
+  "name": "vd339_crosswalk_dusk",
+  "road_ref": "VisDrone uav0000339_00001_v (arterial with zebra crossing, dusk, China)",
+  "posted_limit_kmh": 40,
+  "conflict_zone": [
+    [
+      0,
+      715
+    ],
+    [
+      1904,
+      715
+    ],
+    [
+      1904,
+      880
+    ],
+    [
+      0,
+      880
+    ]
+  ],
+  "speed_trap": [
+    [
+      560,
+      470
+    ],
+    [
+      1120,
+      470
+    ],
+    [
+      1200,
+      700
+    ],
+    [
+      480,
+      700
+    ]
+  ],
+  "calibration_note": "APPROXIMATE: horizon from the road vanishing point (y=270), lateral scale 53 px/m at y=790 from zebra stripe period (~1.0 m, GB 5768), assumed f=1060 px (~84 deg HFOV drone lens), no roll. Posted limit 40 km/h assumed.",
+  "source": "VisDrone2019-MOT val, Zhu et al. (TPAMI 2021); frames re-encoded and stabilised to frame 0",
+  "image_points": [
+    [
+      952.0,
+      1000.0
+    ],
+    [
+      300.0,
+      1000.0
+    ],
+    [
+      1600.0,
+      1000.0
+    ],
+    [
+      700.0,
+      600.0
+    ],
+    [
+      1200.0,
+      600.0
+    ],
+    [
+      952.0,
+      450.0
+    ]
+  ],
+  "world_points": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      -8.76,
+      0.0
+    ],
+    [
+      8.71,
+      0.0
+    ],
+    [
+      -7.49,
+      17.8
+    ],
+    [
+      7.37,
+      17.8
+    ],
+    [
+      -0.0,
+      44.87
+    ]
+  ]
+}

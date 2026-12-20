@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+models/
+*.pt
+data/sites/*/*/video.mp4
+!data/sites/sample*/**
+# VisDrone validation sites: research-use data, not redistributed; rebuild with scripts/visdrone_to_safegap.py
+data/sites/vd*/*
+!data/sites/vd*/site.json
+
+# throwaway copy from the live demo run
+data/sites/demo_live/
